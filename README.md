@@ -19,7 +19,7 @@ Play as **Hank from Madness Combat** in GTA VI. He is an extra character and rep
 | | Tested version | Where |
 |---|---|---|
 | GTA VI, your own legal copy | 1.0.2.1 (Xbox version on PC) | |
-| VODKA | 0.9.2, not on drive G: | [skuza-oss/vodka](https://github.com/skuza-oss/vodka) |
+| VODKA | 0.9.2, not on drive G: | Its GitHub page was blocked for legal reasons on 2026-12-27, so there is no link here |
 | ViceHook | 0.20.0 (with VISE 0.9.1) | [0x000NULL/vicehook](https://github.com/0x000NULL/vicehook/releases) |
 | VicePeds, the **mod** | 1.0.6 | [VicePeds-Mod-1.0.6.zip](https://github.com/FrosttysBots/VicePeds/releases/tag/v1.0.6) |
 | vicerpf, only for installing | **0.15.0** | [vicerpf-v0.15.0-windows-x64.zip](https://github.com/0x000NULL/vicerpf/releases/tag/v0.15.0) |
