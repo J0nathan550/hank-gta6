@@ -1,6 +1,6 @@
 # Hank for GTA VI
 
-![Hank from the front, the side and the back, and his face with red goggles](docs/images/hank.jpg)
+![Hank on a street in the game, his red goggles glowing](docs/images/in-game-street.jpg)
 
 Play as **Hank from Madness Combat** in GTA VI. He is an extra character and replaces nobody.
 
@@ -12,18 +12,17 @@ Play as **Hank from Madness Combat** in GTA VI. He is an extra character and rep
 
 ### [⬇ Download the latest version](https://github.com/J0nathan550/hank-gta6/releases/latest/download/Hank-for-GTA-VI.zip)
 
-<sub>This picture is a render of the model made for the game. Screenshots are below.</sub>
-
 ## Pictures
 
-![Hank aims a shotgun at a police helicopter in the game, his bandana tails flying behind him](docs/images/in-game-helicopter.jpg)
-
-<sub>In the game</sub>
-
-| Details | Coat and tails while running |
+| | |
 |---|---|
-| ![Close-ups of the shirt, belt and bandaged hand](docs/images/details.jpg) | ![Two moments of a run with the coat and tails swinging](docs/images/cloth-running.jpg) |
-| Render of the game model | Cloth test without textures. The tails are coloured to tell them apart |
+| ![Hank walks across a plaza among people, his goggles glowing red](docs/images/in-game-plaza.jpg) | ![Hank aims a shotgun at a police helicopter, his bandana tails flying behind him](docs/images/in-game-helicopter.jpg) |
+
+<sub>Both in the game</sub>
+
+![Hank from the front, the side and the back, and his face](docs/images/hank.jpg)
+
+<sub>Renders of the game model</sub>
 
 **More:** [how Hank was made](docs/making-of.md), with the pictures from building him.
 

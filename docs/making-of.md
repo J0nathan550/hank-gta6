@@ -34,6 +34,8 @@ The coat was tested outside the game first, running and sitting down. The tails 
 
 The first try made the lenses glow and everything else white. The game has two families of clothing materials that cannot share one model. With the body moved to the same family as the lenses, the colours came back.
 
+![Hank on a street in the game, in his right colours and with glowing goggles](images/in-game-street.jpg)
+
 ## 6. Done
 
 ![Hank aims a shotgun at a police helicopter in the game](images/in-game-helicopter.jpg)
