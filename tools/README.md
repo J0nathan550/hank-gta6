@@ -43,3 +43,7 @@ python tools/p8/strip_source.py "$O\\chars\\Hank Coat.character" "$O\\Hank Coat.
 ```
 
 If a build was stopped halfway, use a new empty work folder for the next one.
+
+## Licence
+
+The scripts are under the [MIT licence](LICENSE). Hank himself is not: he stays under [CC BY-NC-SA 3.0](../LICENSE.md).

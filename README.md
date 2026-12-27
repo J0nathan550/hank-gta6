@@ -14,6 +14,13 @@ Play as **Hank from Madness Combat** in GTA VI. He is an extra character and rep
 
 <sub>The picture is a render of the model made for the game, not a screenshot. The glow is added in the game.</sub>
 
+## Pictures
+
+| In the game | Details | Coat and tails while running |
+|---|---|---|
+| ![Hank's coat and a bandana tail in the game](docs/images/in-game-coat.jpg) | ![Close-ups of the shirt, belt and bandaged hand](docs/images/details.jpg) | ![Two moments of a run with the coat and tails swinging](docs/images/cloth-running.jpg) |
+| Screenshot of an early test version, before the lenses glowed | Render of the game model | Cloth test without textures. The tails are coloured to tell them apart |
+
 ## What you need
 
 | | Tested version | Where |
@@ -66,6 +73,6 @@ Curious how a character gets moving cloth and a glowing material? See [docs/how-
 - **Character:** Hank J. Wimbleton from Madness Combat by **Krinkels**
 - **Tools:** VicePeds by FrosttysBots; vicerpf and its mod loader by 0x000NULL; Blender
 
-Hank is shared under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/), like the original model: give credit, no commercial use, same licence for your changes. Details in [LICENSE.md](LICENSE.md).
+Hank is shared under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/), like the original model: give credit, no commercial use, same licence for your changes. Details in [LICENSE.md](LICENSE.md). The scripts in `tools/` are under the [MIT licence](tools/LICENSE).
 
 This is an unofficial fan work. SkelStudio, Krinkels, Rockstar Games and Take-Two Interactive did not make or approve it.

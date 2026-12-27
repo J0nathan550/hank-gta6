@@ -14,6 +14,8 @@ This version of Hank is shared under the **same licence**:
 
 **Changed from the original:** scaled evenly to Jason's height; fitted to the game's skeleton; fewer triangles; textures combined and baked; bandana tails bent into a hanging shape; new cloth files for the coat and the tails; glowing lenses. SkelStudio did not make or approve this version.
 
+**Build scripts:** the files in `tools/` are under the MIT licence, see `tools/LICENSE`. It does not cover the model or the finished character.
+
 **Character:** Hank J. Wimbleton comes from Madness Combat by Krinkels. This is an unofficial fan work.
 
 **Tools used:** VicePeds and its importer by FrosttysBots (MIT), vicerpf by 0x000NULL, Blender.
