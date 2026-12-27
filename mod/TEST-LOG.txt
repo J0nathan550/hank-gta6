@@ -1,0 +1,20 @@
+Extract from a test run on 2026-12-27 (folder names shortened)
+
+vicerpf_mods.log:
+stream ...\loose\HankCloth\stream\characters_secondary_motion_asset_map.zsmam: replaces the game's (archive handle 01110000)
+stream ...\loose\HankCloth\stream\csw_hank_coat.zsm: added (streaming index 00123B16)
+stream ...\loose\HankCloth\stream\csw_hank_tail_left.zsm: added (streaming index 00123B17)
+stream ...\loose\HankCloth\stream\csw_hank_tail_right.zsm: added (streaming index 00123B18)
+
+vise.log:
+[INFO] [ViceHook] VicePeds: custom characters: loader installed, 3 loaded, 0 left out, 0 waiting for a restart
+[INFO] [ViceHook] VicePeds: you are now Hank Coat: asked for be701f2ce1858ed2, the game says be701f2ce1858ed2
+[INFO] [ViceHook notify] You are now Hank Coat
+[INFO] [ViceHook] VicePeds: You are now Hank Coat
+[INFO] [ViceHook] VicePeds: you are now Hank Coat: asked for be701f2ce1858ed2, the game says be701f2ce1858ed2
+[INFO] [ViceHook notify] You are now Hank Coat
+[INFO] [ViceHook] VicePeds: You are now Hank Coat
+
+The glowing lenses, test run 14-27-54 on 2026-12-27 (Hank Glow 1 was the test name of this version's model), vise.log:
+[INFO] [ViceHook] VicePeds: you are now Hank Glow 1: asked for cb1aa0545cebcc29, the game says cb1aa0545cebcc29
+[INFO] [ViceHook] VicePeds: You are now Hank Glow 1
